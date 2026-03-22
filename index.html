@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AccessAbility - Community Support Platform</title>
+
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/accessibility.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Dyslexic&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Accessibility Controls -->
+    <div id="accessibility-controls" class="accessibility-bar">
+        <button id="read-aloud-toggle" class="accessibility-btn" aria-label="Toggle Read Aloud">
+            🔊 Read Aloud
+        </button>
+        <button id="pause-read" class="accessibility-btn" aria-label="Pause Read Aloud">⏸️ Pause</button>
+        <button id="resume-read" class="accessibility-btn" aria-label="Resume Read Aloud">▶️ Resume</button>
+        <button id="voice-command-toggle" class="accessibility-btn" aria-label="Toggle Voice Commands">
+            🎤 Voice Commands
+        </button>
+        <button id="font-toggle" class="accessibility-btn" aria-label="Toggle Dyslexic Font">
+            🔤 Dyslexic Font
+        </button>
+        <button id="high-contrast-toggle" class="accessibility-btn" aria-label="Toggle High Contrast">
+            🎨 High Contrast
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="main-nav" role="navigation">
+        <div class="nav-container">
+            <h1 class="logo">AccessAbility</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="pages/community.html" class="nav-link">Community</a></li>
+                <li><a href="pages/jobs.html" class="nav-link">Jobs</a></li>
+                <li><a href="pages/map.html" class="nav-link">Accessibility Map</a></li>
+                <li><a href="pages/schemes.html" class="nav-link">Government Schemes</a></li>
+                <li><a href="pages/learning.html" class="nav-link">Learning Resources</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <button id="login-btn" class="btn btn-outline">Login</button>
+                <button id="register-btn" class="btn btn-primary">Register</button>
+                
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Connecting Communities, Creating Opportunities</h2>
+                <p>
+                    A supportive platform for people with disabilities to connect, share stories, find mentors, and
+                    access job opportunities.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-large">Join Our Community</button>
+                    <button class="btn btn-secondary btn-large">Explore Features</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="assets/hero-image.jpg" alt="Diverse group of people collaborating" />
+            </div>
+        </section>
+
+        <section class="features">
+            <h2>Platform Features</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    💬
+                    <h3>Community Stories</h3>
+                    <p>Share your experiences and connect with others who understand your journey.</p>
+                </div>
+                <div class="feature-card">
+                    👥
+                    <h3>Mentorship</h3>
+                    <p>Find mentors or become one to guide others in personal and professional growth.</p>
+                </div>
+                <div class="feature-card">
+                    💼
+                    <h3>Job Opportunities</h3>
+                    <p>Access disability-friendly job listings and connect with inclusive employers.</p>
+                </div>
+                <div class="feature-card">
+                    🗺️
+                    <h3>Accessibility Map</h3>
+                    <p>Discover and rate disability-friendly locations in your area.</p>
+                </div>
+                <div class="feature-card">
+                    📋
+                    <h3>Government Schemes</h3>
+                    <p>Access details on available government support programs and benefits.</p>
+                </div>
+                <div class="feature-card">
+                    📚
+                    <h3>Learning Resources</h3>
+                    <p>Find accessible educational materials and tutorials for all learning styles.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="accessibility-highlight">
+            <h2>Built with Accessibility in Mind</h2>
+            <div class="accessibility-features">
+                <div class="access-feature">
+                    🎤
+                    <h3>Voice Controls</h3>
+                    <p>Say "start voice login" to begin voice-based login.</p>
+                </div>
+                <div class="access-feature">
+                    ⌨️
+                    <h3>Keyboard Navigation</h3>
+                    <p>Single spacebar = pause reading, double spacebar = toggle voice commands.</p>
+                </div>
+                <div class="access-feature">
+                    👁️
+                    <h3>Visual Customization</h3>
+                    <p>Toggle high contrast mode and dyslexic-friendly fonts anytime.</p>
+                </div>
+                <div class="access-feature">
+                    🔊
+                    <h3>Screen Reader Friendly</h3>
+                    <p>Fully compatible with major screen readers with proper ARIA labels.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>AccessAbility</h3>
+                <p>Creating inclusive spaces for everyone to connect, learn, and grow.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="pages/community.html">Community</a></li>
+                    <li><a href="pages/jobs.html">Job Board</a></li>
+                    <li><a href="pages/map.html">Accessibility Map</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Accessibility Guide</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Feedback</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 AccessAbility. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+   <!-- Login Modal -->
+<div id="login-modal" class="modal" role="dialog" aria-labelledby="login-modal-title" style="display:none;">
+    <div class="modal-content">
+        <button class="close-modal" aria-label="Close login modal">&times;</button>
+        <h2 id="login-modal-title">Login to AccessAbility</h2>
+
+        <div id="voice-login-status" class="voice-login-status" style="display:none;">
+            <div class="voice-status-indicator">
+                <span class="pulse-animation"></span>
+                <span id="voice-status-text">Voice Login Active</span>
+            </div>
+            <div class="credentials-preview">
+                <div>Email: <span id="preview-email">-</span></div>
+                <div>Password: <span id="preview-password">-</span></div>
+            </div>
+            <button id="cancel-voice-login" class="btn btn-outline btn-small">Cancel Voice Login</button>
+        </div>
+
+        <form id="login-form">
+            <div class="form-group">
+                <label for="username">Email Address</label>
+                <input type="email" id="username" name="username" required />
+                <small>Just say your username (e.g., "john doe" becomes "johndoe@gmail.com")</small>
+            </div>
+
+            <div class="form-group password-field">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required />
+                <button type="button" class="toggle-password" aria-label="Show password">👁️</button>
+                <small>Click the eye icon to show/hide password</small>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Login</button>
+                <button type="button" id="speech-login" class="btn btn-outline">Voice Login</button>
+            </div>
+        </form>
+    </div>
+</div>
+    <!-- Speech Feedback -->
+    <div id="speech-feedback" class="speech-feedback" aria-live="polite"></div>
+
+    <!-- Scripts -->
+    <script src="scripts/speech.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>

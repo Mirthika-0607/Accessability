@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register - AccessAbility</title>
+    <link rel="stylesheet" href="../styles/main.css" />
+    <link rel="stylesheet" href="../styles/accessibility.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Dyslexic&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <!-- Accessibility Controls -->
+    <div id="accessibility-controls" class="accessibility-bar">
+        <button id="read-aloud-toggle" class="accessibility-btn" aria-label="Toggle Read Aloud">
+            🔊 Read Aloud
+        </button>
+        <button id="pause-read" class="accessibility-btn" aria-label="Pause Read Aloud">⏸️ Pause</button>
+        <button id="resume-read" class="accessibility-btn" aria-label="Resume Read Aloud">▶️ Resume</button>
+        <button id="voice-command-toggle" class="accessibility-btn" aria-label="Toggle Voice Commands">
+            🎤 Voice Commands
+        </button>
+        <button id="font-toggle" class="accessibility-btn" aria-label="Toggle Dyslexic Font">
+            🔤 Dyslexic Font
+        </button>
+        <button id="high-contrast-toggle" class="accessibility-btn" aria-label="Toggle High Contrast">
+            🎨 High Contrast
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="main-nav" role="navigation">
+        <div class="nav-container">
+            <h1 class="logo">AccessAbility</h1>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="community.html" class="nav-link">Community</a></li>
+                <li><a href="jobs.html" class="nav-link">Jobs</a></li>
+                <li><a href="map.html" class="nav-link">Accessibility Map</a></li>
+                <li><a href="schemes.html" class="nav-link">Government Schemes</a></li>
+                <li><a href="learning.html" class="nav-link">Learning Resources</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <button id="login-btn" class="btn btn-outline">Login</button>
+                <button id="register-btn" class="btn btn-primary">Register</button>
+            </div>
+            <!-- In your register.html, update the password field -->
+
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <section class="register-section">
+            <div class="register-container">
+                <h2>Create Your Account</h2>
+                <p>Join our inclusive community and access all features</p>
+
+                <div id="voice-register-status" class="voice-register-status" style="display:none;">
+                    <div class="voice-status-indicator">
+                        <span class="pulse-animation"></span>
+                        <span id="voice-status-text">Voice Registration Active</span>
+                    </div>
+                    <div class="credentials-preview">
+                        <div>Email: <span id="preview-register-email">-</span></div>
+                        <div>Password: <span id="preview-register-password">-</span></div>
+                        <div>Phone: <span id="preview-phone">-</span></div>
+                        <div>Disabilities: <span id="preview-disabilities">-</span></div>
+                        <div>Education: <span id="preview-education">-</span></div>
+                        <div>Job Status: <span id="preview-job-status">-</span></div>
+                    </div>
+                    <button id="cancel-voice-register" class="btn btn-outline btn-small">Cancel Voice Registration</button>
+                </div>
+
+                <form id="register-form" class="register-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="register-email">Email Address *</label>
+                            <input type="email" id="register-email" name="email" required />
+                        </div>
+                        <div class="form-group password-field">
+    <label for="register-password">Password *</label>
+    <input type="password" id="register-password" name="password" required />
+    <button type="button" class="toggle-password" aria-label="Show password">👁️</button>
+    <small>Click the eye icon to show/hide password</small>
+</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="disabilities">Disabilities / Conditions *</label>
+                        <select id="disabilities" name="disabilities" multiple size="4" required>
+                            <option value="visual">Visual Impairment</option>
+                            <option value="hearing">Hearing Impairment</option>
+                            <option value="mobility">Mobility Impairment</option>
+                            <option value="cognitive">Cognitive Disability</option>
+                            <option value="speech">Speech Disability</option>
+                            <option value="autism">Autism Spectrum</option>
+                            <option value="none">No Disability</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <small>Hold Ctrl/Cmd to select multiple options</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="education">Highest Education Level *</label>
+                        <select id="education" name="education" required>
+                            <option value="">Select Education Level</option>
+                            <option value="highschool">High School</option>
+                            <option value="diploma">Diploma</option>
+                            <option value="bachelors">Bachelor's Degree</option>
+                            <option value="masters">Master's Degree</option>
+                            <option value="phd">PhD</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Are you looking for a job? *</label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="job-seeking" value="yes" required />
+                                <span>Yes, I'm looking for a job</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="job-seeking" value="no" required />
+                                <span>No, not currently looking</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary btn-large">Create Account</button>
+                        <button type="button" id="speech-register" class="btn btn-outline btn-large">Voice Registration</button>
+                    </div>
+
+                    <div class="login-link">
+                        <p>Already have an account? <a href="../index.html" id="open-login-modal">Login here</a></p>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>AccessAbility</h3>
+                <p>Creating inclusive spaces for everyone to connect, learn, and grow.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="community.html">Community</a></li>
+                    <li><a href="jobs.html">Job Board</a></li>
+                    <li><a href="map.html">Accessibility Map</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Accessibility Guide</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Feedback</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 AccessAbility. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Speech Feedback -->
+    <div id="speech-feedback" class="speech-feedback" aria-live="polite"></div>
+
+    <!-- Scripts -->
+    <script src="../scripts/speech.js"></script>
+    <script src="../scripts/main.js"></script>
+    <script src="../scripts/voice-register.js"></script>
+    <script>
+// Enhanced registration handler with WAMP debugging
+document.getElementById('register-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const formData = {
+        email: document.getElementById('register-email').value,
+        password: document.getElementById('register-password').value,
+        phone: document.getElementById('phone').value,
+        disabilities: Array.from(document.getElementById('disabilities').selectedOptions).map(opt => opt.value),
+        education: document.getElementById('education').value,
+        job_seeking: document.querySelector('input[name="job-seeking"]:checked')?.value
+    };
+
+    console.log('WAMP Registration Data:', formData);
+
+    // Validate all fields
+    const missingFields = [];
+    if (!formData.email) missingFields.push('Email');
+    if (!formData.password) missingFields.push('Password');
+    if (!formData.phone) missingFields.push('Phone');
+    if (formData.disabilities.length === 0) missingFields.push('Disabilities');
+    if (!formData.education) missingFields.push('Education');
+    if (!formData.job_seeking) missingFields.push('Job Seeking Status');
+
+    if (missingFields.length > 0) {
+        alert('Please fill all required fields: ' + missingFields.join(', '));
+        return;
+    }
+
+    // Show loading state
+    const submitBtn = document.querySelector('#register-form button[type="submit"]');
+    const originalText = submitBtn.textContent;
+    submitBtn.textContent = 'Registering...';
+    submitBtn.disabled = true;
+
+    // Send to WAMP server
+    fetch('../api/register.php', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(formData)
+    })
+    .then(response => {
+        console.log('WAMP Response Status:', response.status);
+        return response.json().then(data => ({status: response.status, data}));
+    })
+    .then(({status, data}) => {
+        console.log('WAMP Response Data:', data);
+        
+        if (data.success) {
+            alert('✅ Registration successful! Please login.');
+            window.location.href = '../index.html';
+        } else {
+            alert('❌ Registration failed: ' + data.message);
+        }
+    })
+    .catch(error => {
+        console.error('WAMP Fetch Error:', error);
+        alert('❌ Network error. Please check:\n1. WAMP server is running\n2. API files are in correct location\n3. Check browser console for details');
+    })
+    .finally(() => {
+        // Reset button state
+        submitBtn.textContent = originalText;
+        submitBtn.disabled = false;
+    });
+});
+
+// Enhanced voice registration for WAMP
+function submitVoiceRegistration() {
+    const formData = {
+        email: registrationData.email,
+        password: registrationData.password,
+        phone: registrationData.phone,
+        disabilities: registrationData.disabilities,
+        education: registrationData.education,
+        job_seeking: registrationData.jobSeeking
+    };
+
+    console.log('WAMP Voice Registration Data:', formData);
+
+    fetch('../api/register.php', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(formData)
+    })
+    .then(response => response.json().then(data => ({status: response.status, data})))
+    .then(({status, data}) => {
+        console.log('WAMP Voice Registration Response:', data);
+        if (data.success) {
+            speak("Registration successful! Welcome to AccessAbility.");
+            setTimeout(() => {
+                window.location.href = '../index.html';
+            }, 2000);
+        } else {
+            speak("Registration failed: " + data.message);
+            // Allow retry
+            setTimeout(() => {
+                if (typeof startRegisterRecognition === 'function') {
+                    startRegisterRecognition();
+                }
+            }, 3000);
+        }
+    })
+    .catch(error => {
+        console.error('WAMP Voice Registration Error:', error);
+        speak("Network error. Please try manual registration.");
+    });
+}
+
+// Remove the problematic inline code that was causing the 'case' error
+// The voice registration confirmation should be in voice-register.js, not here
+// Password visibility toggle for registration page
+document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('.toggle-password').forEach(button => {
+        button.addEventListener('click', function() {
+            const input = this.parentElement.querySelector('input');
+            const isPassword = input.type === 'password';
+            
+            // Toggle input type
+            input.type = isPassword ? 'text' : 'password';
+            
+            // Update button appearance and accessibility
+            this.innerHTML = isPassword ? '👁️‍🗨️' : '👁️';
+            this.setAttribute('aria-label', isPassword ? 'Hide password' : 'Show password');
+            this.setAttribute('aria-pressed', isPassword);
+            
+            // Focus management for accessibility
+            input.focus();
+        });
+        
+        // Keyboard support
+        button.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                this.click();
+            }
+        });
+    });
+});
+
+    // Also add keyboard support for toggles
+    document.querySelectorAll('.toggle-password').forEach(button => {
+        button.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                this.click();
+            }
+        });
+    });
+
+</script>
+</body>
+</html>
